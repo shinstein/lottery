@@ -1,6 +1,9 @@
 # 飞书扫码抽奖系统
 
 这是一个基于飞书扫码的年会抽奖系统，用户可以通过飞书扫描二维码参与抽奖，参与人员信息会以瀑布流形式实时显示在页面上。
+<img width="2419" height="2267" alt="image" src="https://github.com/user-attachments/assets/2b0ea3c5-7fa4-40fa-84de-53ba78b6dac4" />
+
+
 
 ## 功能特性
 
